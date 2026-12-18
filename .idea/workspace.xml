@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a6097937-c3f5-46b7-b302-f37a242666aa" name="Changes" comment="Añadido horas de clase en el menu despegable" />
+    <list default="true" id="a6097937-c3f5-46b7-b302-f37a242666aa" name="Changes" comment="Añadido horas de clase en el menu despegable">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/module-info.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/module-info.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,11 +103,16 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.App.executor": "Run",
+    "Maven.gymfit-manager [clean].executor": "Run",
+    "Maven.gymfit-manager [dependency:copy-dependencies...].executor": "Run",
+    "Maven.gymfit-manager [org.openjfx:javafx-maven-plugin:0.0.8:run].executor": "Run",
+    "Maven.gymfit-manager [package].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
@@ -121,6 +129,11 @@
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn dependency:copy-dependencies -DoutputDirectory=target/lib -DincludeScope=runtime" />
+    </option>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
